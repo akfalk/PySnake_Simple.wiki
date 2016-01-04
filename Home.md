@@ -8,4 +8,4 @@ Player one is white and controls via the arrow keys.
 
 Player two is grey and controls via a-d-w-s
 
-Start the game: python PySnake/raspberry_snake.py
+Start the game: python PySnake_Simple/raspberry_snake.py
